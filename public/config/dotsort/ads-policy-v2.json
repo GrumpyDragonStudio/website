@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 2,
+  "revision": "dotsort-v2-level10-v1",
+  "interstitialEnabled": true,
+  "rewardedEnabled": true,
+  "interstitialAfterHours": 0,
+  "secondsBetweenInterstitials": 60,
+  "skipInterstitialAfterRewarded": true
+}
